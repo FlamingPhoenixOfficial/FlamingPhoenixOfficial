@@ -83,7 +83,7 @@ fun_fact: "I turn coffee into code ☕"
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=flamingphoenixofficial&theme=redical&bg_color=0d1117&hide_border=true&area=true" alt="contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=flamingphoenixofficial&theme=github-dark&bg_color=0d1117&hide_border=true&area=true" alt="contribution graph" />
 </div>
 
 <br/>
@@ -94,19 +94,7 @@ fun_fact: "I turn coffee into code ☕"
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="dev quote" />
 </div>
 
-<br/>
 
-## 🐍 Snake Eating My Contributions
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flamingphoenixofficial/flamingphoenixofficial/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/flamingphoenixofficial/flamingphoenixofficial/output/github-contribution-grid-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/flamingphoenixofficial/flamingphoenixofficial/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
-<br/>
 
 ## 🤝 Connect With Me
 
