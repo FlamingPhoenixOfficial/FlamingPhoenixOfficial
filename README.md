@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=FlamingPhoenixOfficial&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=35" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=FlamingPhoenixOfficial&fontSize=40&fontColor=fff&animation=twinkling&fontAlignY=35" alt="header" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+FlamingPhoenixOfficial+%F0%9F%94%A5;Full-Stack+Developer+%7C+Game+Dev+%7C+Tinkerer;Java+%7C+JavaScript+%7C+C%23+%7C+C%2B%2B+%7C+Lua;Building+cool+stuff+with+code+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=520&lines=Hey+there!+I'm+FlamingPhoenix+%F0%9F%94%A5;Full-Stack+Dev+%7C+Game+Dev+%7C+Tinkerer;Java+%7C+JS+%7C+C%23+%7C+C%2B%2B+%7C+Lua;Building+cool+stuff+with+code+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
